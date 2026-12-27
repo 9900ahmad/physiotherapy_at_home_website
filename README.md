@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SouthDelhi Physio
 
-# Run and deploy your AI Studio app
+Static React + Vite + TypeScript site. No API key or backend is required.
 
-This contains everything you need to run your app locally.
+## Local development
 
-View your app in AI Studio: https://ai.studio/apps/3f46300b-c28a-4017-b4c7-791b6733b289
+```sh
+npm install
+npm run dev
+```
 
-## Run Locally
+## Production build
 
-**Prerequisites:**  Node.js
+```sh
+npm run build
+```
 
+Vite builds the frontend into `dist/`; the SEO generator then creates standalone HTML pages, sitemap, robots.txt and llms files in that directory.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Cloudflare Workers
+
+- Production branch: main
+- Root directory: /
+- Build command: leave blank (Wrangler runs npm run build automatically)
+- Deploy command: npx wrangler deploy
+
+Wrangler runs the build from `wrangler.jsonc` automatically, then publishes `dist/`.
+
+For Cloudflare Pages instead, use the React (Vite) preset, the same build command and output directory `dist`.
+
+**Booking form:** Existing requests are kept in the visitor's browser only, not sent to a clinic or server. There is no online booking backend.

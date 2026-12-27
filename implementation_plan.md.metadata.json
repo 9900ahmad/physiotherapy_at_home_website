@@ -1,6 +1,0 @@
-{
-  "summary":  "Implementation plan to upgrade SouthDelhi Physio into 40 pre-rendered standalone HTML pages (30 separate 1-condition-1-page guides, 6 specialty hubs, 4 core pages), replace all sketch SVGs with 6 photorealistic clinical photographs, add grouped topic FAQs on the homepage bottom, and generate complete sitemap.xml, robots.txt, llms.txt, and llms-full.txt for search engines and AI crawlers.",
-  "updatedAt":  "2026-12-27T20:24:55.856383757Z",
-  "requestFeedback":  true,
-  "userFacing":  true
-}

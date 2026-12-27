@@ -1,0 +1,67 @@
+# SouthDelhi Physio
+
+> Certified 1-on-1 physiotherapy at home across South Delhi covering spinal care, sciatica, joint rehabilitation, neurological recovery, sports injuries, post-operative surgery rehab, and geriatric senior care.
+
+Every condition has its own dedicated standalone canonical page containing H1–H5 clinical depth, symptom tables, urgent red flags, phase-by-phase home rehabilitation protocols, and topic-specific FAQs.
+
+## Core Pages
+- [Home](https://pthomedelhi.co.in/): Overview of South Delhi doorstep physiotherapy services, 6 specialty pillars, recovery stories, and topic-linked FAQs.
+- [All 30 Condition Pages](https://pthomedelhi.co.in/conditions/): Searchable directory of every individual standalone physiotherapy topic.
+- [South Delhi Service Areas](https://pthomedelhi.co.in/south-delhi-service-areas/): Colonies covered including Greater Kailash, Defence Colony, Hauz Khas, Saket, Vasant Vihar, Green Park, Lajpat Nagar, Malviya Nagar, CR Park, and Kalkaji.
+- [Book Home Visit](https://pthomedelhi.co.in/book-home-visit/): Request a certified 1-on-1 home physiotherapy assessment.
+
+## Specialty Hubs
+- [Spinal & Back Pain Care](https://pthomedelhi.co.in/spinal-physiotherapy-south-delhi/): Certified 1-on-1 spinal physiotherapy at home across South Delhi for lower back pain, slip disc, sciatica, cervical spondylosis, tech neck, and muscle strains.
+- [Joint & Orthopedic Rehabilitation](https://pthomedelhi.co.in/joint-orthopedic-physiotherapy-south-delhi/): Doorstep 1-on-1 joint rehabilitation across South Delhi for knee osteoarthritis, frozen shoulder, meniscus injuries, runner’s knee, hip, ankle, and wrist pain.
+- [Neurological Rehabilitation](https://pthomedelhi.co.in/neurological-physiotherapy-south-delhi/): Specialized 1-on-1 neuro physiotherapy at home in South Delhi for stroke recovery, Parkinson’s disease, spinal cord injury, Bell’s palsy, neuropathy, and balance disorders.
+- [Sports Injury Rehabilitation](https://pthomedelhi.co.in/sports-injury-physiotherapy-south-delhi/): Return-to-sport 1-on-1 home physiotherapy across South Delhi for ACL/MCL tears, rotator cuff injuries, runner’s knee, shin splints, tennis elbow, and Achilles tendinitis.
+- [Post-Operative Rehabilitation](https://pthomedelhi.co.in/post-operative-physiotherapy-south-delhi/): Safe post-surgery physiotherapy at home across South Delhi after knee replacement (TKR), hip replacement (THR), spine surgery, ACL arthroscopy, and fracture ORIF.
+- [Geriatric & Senior Physiotherapy](https://pthomedelhi.co.in/geriatric-physiotherapy-south-delhi/): Gentle 1-on-1 geriatric physiotherapy at home across South Delhi for balance and fall prevention, sarcopenia, osteoporosis, arthritis stiffness, and post-hospital recovery.
+
+## Standalone Condition Guides (30 Individual Pages)
+
+### Spinal & Back Pain Care
+- [Sciatica & Sciatic Nerve Pain](https://pthomedelhi.co.in/sciatica-treatment-south-delhi/): Complete guide to sciatica pain relief at home in South Delhi: L4, L5 & S1 nerve symptoms, causes, red flags, piriformis vs disc pain, and phase-wise physiotherapy treatment.
+- [Lower Back Pain (Lumbago)](https://pthomedelhi.co.in/lower-back-pain-treatment-south-delhi/): Effective home physiotherapy for lower back pain (lumbago) in South Delhi. Understand causes, morning stiffness, acute spasm relief, and core stability rehab.
+- [Slip Disc / Herniated Disc](https://pthomedelhi.co.in/slip-disc-physiotherapy-at-home/): Non-surgical slip disc & herniated disc physiotherapy at home in South Delhi. Stages of disc bulge, decompression exercises, symptoms, and safe recovery timeline.
+- [Cervical Spondylosis](https://pthomedelhi.co.in/cervical-spondylosis-physiotherapy/): Relieve neck pain, stiffness, vertigo, and radiating shoulder/arm tingling with certified cervical spondylosis physiotherapy at home across South Delhi.
+- [Posture Pain ("Tech Neck")](https://pthomedelhi.co.in/tech-neck-posture-pain-treatment/): Fix rounded shoulders, forward head posture, upper back tightness, and desk-job neck pain with 1-on-1 ergonomic physiotherapy at home in South Delhi.
+- [Muscle Strains & Ligament Sprains](https://pthomedelhi.co.in/muscle-strain-ligament-sprain-rehab/): Grade 1–3 muscle strain and ligament sprain rehabilitation at home in South Delhi. Recovery protocols for back pulls, hamstring, calf, groin, and ankle sprains.
+
+### Joint & Orthopedic Rehabilitation
+- [Knee Osteoarthritis (OA)](https://pthomedelhi.co.in/knee-osteoarthritis-physiotherapy/): Non-surgical knee osteoarthritis (OA) physiotherapy at home across South Delhi. Reduce stiffness, ease stair pain, build quad strength, and delay knee replacement.
+- [Frozen Shoulder (Adhesive Capsulitis)](https://pthomedelhi.co.in/frozen-shoulder-treatment-at-home/): Gentle stage-matched frozen shoulder (adhesive capsulitis) treatment at home in South Delhi. Restore overhead reach, relieve night pain, and recover safely.
+- [Ligament & Meniscus Injuries](https://pthomedelhi.co.in/ligament-meniscus-injury-rehab/): Non-surgical and post-arthroscopy physiotherapy at home in South Delhi for medial/lateral meniscus tears, knee sprains, clicking, and joint instability.
+- [Hip, Ankle & Wrist Joint Pain](https://pthomedelhi.co.in/hip-ankle-wrist-joint-pain-physio/): Doorstep physiotherapy in South Delhi for plantar fasciitis, heel pain, ankle stiffness, hip arthritis/bursitis, wrist tendinitis, and carpal tunnel strain.
+- [Age-Related Joint Stiffness](https://pthomedelhi.co.in/age-related-joint-stiffness-care/): Gentle home physiotherapy in South Delhi for age-related joint stiffness, morning rigidity, mild swelling, synovial lubrication, and low-impact mobility.
+
+### Neurological Rehabilitation
+- [Stroke Recovery (Hemiplegia)](https://pthomedelhi.co.in/stroke-recovery-physiotherapy-at-home/): Specialized 1-on-1 stroke rehabilitation at home across South Delhi for paralysis, hemiplegia, spasticity, arm/leg recovery, balance, and independent walking.
+- [Parkinson’s Disease](https://pthomedelhi.co.in/parkinsons-disease-physiotherapy/): Specialized Parkinson’s home physiotherapy in South Delhi: big amplitude exercises, freezing of gait cueing, posture correction, balance, and fall prevention.
+- [Bell’s Palsy (Facial Paralysis)](https://pthomedelhi.co.in/bells-palsy-facial-physiotherapy/): Gentle Bell’s palsy physiotherapy at home in South Delhi: mirror retraining, facial massage, eye protection care, synkinesis prevention, and nerve recovery.
+- [Neuropathy, GBS & Nerve Injuries](https://pthomedelhi.co.in/peripheral-neuropathy-gbs-rehab/): Home physiotherapy in South Delhi for peripheral neuropathy, Guillain-Barré Syndrome (GBS), spinal cord injury mobility, foot drop, numbness, and nerve recovery.
+- [Spinal Cord Injury Rehab](https://pthomedelhi.co.in/spinal-cord-injury-physiotherapy/): Specialized 1-on-1 spinal cord injury (SCI) home physiotherapy in South Delhi: strengthening, transfer training, spasticity care, pressure-relief, and mobility.
+
+### Sports Injury Rehabilitation
+- [ACL, MCL & Ankle Ligament Tears](https://pthomedelhi.co.in/acl-mcl-ligament-tear-rehab/): Milestone-based ACL, MCL, and ankle ligament tear physiotherapy at home in South Delhi—covering non-surgical rehab, pre-hab, and post-reconstruction return to sport.
+- [Rotator Cuff & Shoulder Injuries](https://pthomedelhi.co.in/rotator-cuff-shoulder-injury-rehab/): 1-on-1 home physiotherapy in South Delhi for rotator cuff tendinopathy, shoulder impingement, partial tears, gym lifting pain, cricket/badminton shoulder rehab.
+- [Runner’s Knee & Shin Splints](https://pthomedelhi.co.in/runners-knee-shin-splints-treatment/): Overuse running injury rehab at home in South Delhi for patellofemoral pain (runner’s knee), shin splints (MTSS), cadence tuning, and hip-glute strength.
+- [Tennis Elbow & Golfer’s Elbow](https://pthomedelhi.co.in/tennis-golfers-elbow-physiotherapy/): Dedicated home physiotherapy in South Delhi for tennis elbow (lateral epicondylitis) and golfer’s elbow (medial epicondylitis) using eccentric tendon loading.
+- [Achilles Tendinitis & Plantar Fasciitis](https://pthomedelhi.co.in/achilles-tendinitis-plantar-fasciitis-rehab/): Targeted home physiotherapy in South Delhi for Achilles tendinitis and plantar fasciitis heel pain using heavy-slow calf loading, arch taping, and footwear guidance.
+
+### Post-Operative Rehabilitation
+- [Knee Replacement (TKR) Rehab](https://pthomedelhi.co.in/knee-replacement-tkr-physiotherapy/): Safe week-by-week total knee replacement (TKR) and partial knee physiotherapy at home in South Delhi. Restore full bending, straightening, stairs, and walking.
+- [Hip Replacement (THR) Rehab](https://pthomedelhi.co.in/hip-replacement-thr-physiotherapy/): Safe total hip replacement (THR) physiotherapy at home in South Delhi. Hip precautions, lateral strength, gait retraining, walker weaning, and home safety.
+- [Spine Surgery Rehab](https://pthomedelhi.co.in/spine-surgery-physiotherapy-at-home/): Surgeon-guided home physiotherapy in South Delhi after spine surgery (discectomy, laminectomy, spinal fusion). BLT precautions, log-roll transfers, and safe walking.
+- [Shoulder Surgery & Bankart Rehab](https://pthomedelhi.co.in/shoulder-surgery-bankart-rehab/): Surgeon-protocol home physiotherapy in South Delhi after rotator cuff repair, Bankart labral repair, and shoulder arthroscopy—protecting grafts while restoring reach.
+- [Fracture Fixation (ORIF) Rehab](https://pthomedelhi.co.in/fracture-fixation-orif-rehab/): Safe home physiotherapy in South Delhi after ORIF plates, rods, screws, or plaster cast removal. Restore joint mobility, reduce stiffness, and rebuild limb strength.
+
+### Geriatric & Senior Physiotherapy
+- [Balance & Fall Prevention](https://pthomedelhi.co.in/senior-balance-fall-prevention-physio/): Gentle 1-on-1 balance and fall prevention physiotherapy at home across South Delhi for older adults—gait stability, dizziness/ataxia drills, and home safety audits.
+- [Osteoporosis Management](https://pthomedelhi.co.in/osteoporosis-physiotherapy-at-home/): Bone-safe weight-bearing, posture, and fracture-prevention physiotherapy at home in South Delhi for osteoporosis and osteopenia. Safe exercises to avoid spine rounding.
+- [Post-Hospitalization Recovery](https://pthomedelhi.co.in/post-hospitalization-elderly-rehab/): Gentle stamina, mobility, and daily living (ADL) physiotherapy at home in South Delhi after ICU stays, infections, prolonged bed rest, or hospital discharge.
+- [Sarcopenia (Muscle Weakness)](https://pthomedelhi.co.in/sarcopenia-muscle-weakness-rehab/): Safe low-impact strength physiotherapy at home in South Delhi for age-related muscle weakness (sarcopenia). Rebuild leg power, chair stands, core, and daily stamina.
+
+## Full Knowledge Corpus
+- [llms-full.txt](https://pthomedelhi.co.in/llms-full.txt): Complete markdown text of symptoms, red flags, rehab phases, and FAQs for all 30 conditions.
+- [sitemap.xml](https://pthomedelhi.co.in/sitemap.xml): Full XML sitemap indexing all 40 clean canonical URLs.

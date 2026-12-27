@@ -117,7 +117,7 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
             Request a Certified Home Physiotherapy Assessment
           </h1>
           <p className="mt-3 max-w-2xl text-base text-[#4b6163]">
-            Share your primary condition and preferred South Delhi timing window. Our coordinator confirms a certified 1-on-1 physiotherapist visit tailored to your mobility needs.
+            Prepare a visit request for your preferred South Delhi timing window. This form saves details only on your device; it does not contact a coordinator or confirm an appointment.
           </p>
         </div>
       </section>
@@ -145,7 +145,7 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
                 >
                   <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold">Home visit request saved for {submitted.patientName}</p>
+                    <p className="font-semibold">Request saved on this device for {submitted.patientName}</p>
                     <p className="mt-1 text-xs text-[#162a2c]">
                       {submitted.conditionTitle} · {submitted.locality} · {submitted.slot}
                     </p>
@@ -257,10 +257,10 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
                 type="submit"
                 className="w-full rounded-md bg-[#0f6b66] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0a504c] sm:w-auto"
               >
-                Submit Home Visit Request
+                Save Request on This Device
               </button>
               <p className="text-xs text-[#647a7c]">
-                Note: This demo stores your request locally in your browser so you can preview and manage bookings right away.
+                This form stores details locally in your browser. No information is sent to the clinic and no booking is confirmed. Avoid entering sensitive medical details on a shared device.
               </p>
             </form>
           </div>

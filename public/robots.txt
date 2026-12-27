@@ -32,6 +32,6 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://southdelhiphysio.in/sitemap.xml
-# AI knowledge index: https://southdelhiphysio.in/llms.txt
-# Full AI markdown corpus: https://southdelhiphysio.in/llms-full.txt
+Sitemap: https://pthomedelhi.co.in/sitemap.xml
+# AI knowledge index: https://pthomedelhi.co.in/llms.txt
+# Full AI markdown corpus: https://pthomedelhi.co.in/llms-full.txt
