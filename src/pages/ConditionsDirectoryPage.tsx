@@ -43,10 +43,10 @@ export function ConditionsDirectoryPage({ onNavigate }: ConditionsDirectoryPageP
           </nav>
 
           <h1 className="font-serif text-[clamp(2rem,3.6vw,3rem)] font-semibold leading-[1.1] text-[#162a2c]">
-            Complete Physiotherapy Condition Directory ({ALL_CONDITIONS.length} Guides)
+            Physiotherapy Condition Guides: Symptoms & Home Recovery
           </h1>
           <p className="mt-3 max-w-2xl text-base text-[#4b6163]">
-            Every condition lives on its own dedicated pre-rendered HTML page with a clean canonical URL, real physiotherapy photography, symptom matrix, red-flag checks, nested H1–H5 clinical depth, FAQ schema, and cross-linked recovery pathways.
+            Find the guide for your main difficulty, from back and joint pain to neurological recovery, surgery and older adult mobility. Each guide explains urgent signs, practical next steps and home assessment.
           </p>
 
           {/* Search & Interactive Category Segmented Filter */}

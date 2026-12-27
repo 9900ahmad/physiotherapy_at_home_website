@@ -1,6 +1,7 @@
+import { HUB_GUIDES } from './patientGuides';
 import type { CategoryHub } from './types';
 
-export const CATEGORY_HUBS: CategoryHub[] = [
+export const CATEGORY_HUBS: CategoryHub[] = ([
   {
     slug: 'spinal-care',
     path: '/spinal-physiotherapy-south-delhi/',
@@ -386,7 +387,10 @@ export const CATEGORY_HUBS: CategoryHub[] = [
     ],
     relatedHubSlugs: ['neuro-rehab', 'joint-rehab', 'post-operative'],
   },
-];
+] as CategoryHub[]).map((hub) => {
+  const g = HUB_GUIDES[hub.slug];
+  return {...hub, h1:g.title, metaTitle:g.title, metaDescription:g.description, lead:g.lead, whyHomeCare:g.assessment};
+});
 
 export function getCategoryHub(slug: string): CategoryHub | undefined {
   return CATEGORY_HUBS.find((hub) => hub.slug === slug);

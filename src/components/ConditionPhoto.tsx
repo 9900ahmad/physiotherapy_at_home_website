@@ -6,7 +6,7 @@ export const SPECIALTY_PHOTOS: Record<CategorySlug, { src: string; objectPositio
   'spinal-care': {
     src: '/src/assets/images/physio_spinal_home_1798403139551.jpg',
     objectPosition: 'object-center',
-    label: 'Certified home spinal & sciatica mobilization in South Delhi',
+    label: 'Spine rehabilitation illustration',
   },
   'joint-rehab': {
     src: '/src/assets/images/physio_joint_knee_1798403140583.jpg',

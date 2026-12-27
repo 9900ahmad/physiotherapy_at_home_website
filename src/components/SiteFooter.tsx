@@ -21,13 +21,13 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-3">
             <SiteLink to="/" onNavigate={onNavigate} className="font-serif text-xl font-semibold text-white">
-              SouthDelhi Physio
+              PHYSIOTHERAPY AT HOME
             </SiteLink>
             <p className="text-sm leading-relaxed text-[#b5c7c3]">
-              Certified 1-on-1 physiotherapy delivered safely at home across Greater Kailash, Defence Colony, Hauz Khas, Saket, Vasant Vihar, Green Park, Lajpat Nagar, and nearby South Delhi colonies.
+              Home physiotherapy information and care planning across Greater Kailash, Defence Colony, Hauz Khas, Saket, Vasant Vihar, Green Park, Lajpat Nagar, and nearby South Delhi colonies.
             </p>
             <p className="text-xs text-[#8ea5a0]">
-              Monday–Sunday · 7:00 AM – 8:30 PM
+              Confirm appointment availability directly.
             </p>
           </div>
 
@@ -84,7 +84,7 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
               </li>
               <li>
                 <SiteLink to="/book-home-visit/" onNavigate={onNavigate} className="transition-colors hover:text-white">
-                  Book a Home Assessment
+                  Prepare a Home Assessment
                 </SiteLink>
               </li>
               <li>
@@ -102,8 +102,8 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-[#8ea5a0] sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 SouthDelhi Physio. Educational guides support—and do not replace—in-person medical diagnosis.</p>
-          <p>Clean canonical URLs · 40 standalone HTML pages</p>
+          <p>© PHYSIOTHERAPY AT HOME. Educational guides support—and do not replace—in-person medical diagnosis.</p>
+          <p>South Delhi, India</p>
         </div>
       </div>
     </footer>

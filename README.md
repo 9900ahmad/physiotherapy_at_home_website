@@ -1,4 +1,4 @@
-# SouthDelhi Physio
+# PHYSIOTHERAPY AT HOME
 
 Static React + Vite + TypeScript site. No API key or backend is required.
 

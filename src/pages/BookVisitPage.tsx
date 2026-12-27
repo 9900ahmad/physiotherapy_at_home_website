@@ -110,11 +110,11 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
               Home
             </SiteLink>
             <span aria-hidden="true">/</span>
-            <span className="text-[#162a2c]">Book Home Visit</span>
+            <span className="text-[#162a2c]">Prepare Home Visit</span>
           </nav>
 
           <h1 className="font-serif text-[clamp(2rem,3.6vw,3rem)] font-semibold leading-[1.1] text-[#162a2c]">
-            Request a Certified Home Physiotherapy Assessment
+            Prepare for a Home Physiotherapy Assessment in South Delhi
           </h1>
           <p className="mt-3 max-w-2xl text-base text-[#4b6163]">
             Prepare a visit request for your preferred South Delhi timing window. This form saves details only on your device; it does not contact a coordinator or confirm an appointment.
