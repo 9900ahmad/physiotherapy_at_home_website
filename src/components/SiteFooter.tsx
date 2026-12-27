@@ -20,8 +20,11 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-3">
-            <SiteLink to="/" onNavigate={onNavigate} className="font-serif text-xl font-semibold text-white">
-              PHYSIOTHERAPY AT HOME
+            <SiteLink to="/" onNavigate={onNavigate} className="brand-link flex items-center gap-3 text-sm font-bold leading-tight text-white" aria-label="PHYSIOTHERAPY AT HOME — home page">
+              <span className="flex shrink-0 items-center justify-center rounded-2xl bg-[#f7f9f8] p-2">
+                <img className="brand-logo h-[60px] w-[78px] object-contain" src="/physiotherapy-at-home-logo.png" width={560} height={434} alt="" loading="lazy" decoding="async"/>
+              </span>
+              <span>PHYSIOTHERAPY<br/>AT HOME</span>
             </SiteLink>
             <p className="text-sm leading-relaxed text-[#b5c7c3]">
               Home physiotherapy information and care planning across Greater Kailash, Defence Colony, Hauz Khas, Saket, Vasant Vihar, Green Park, Lajpat Nagar, and nearby South Delhi colonies.

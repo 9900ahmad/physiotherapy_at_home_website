@@ -8,7 +8,7 @@ const context='https://schema.org';
 const SITE_ID=SITE_ORIGIN+'/#website';
 const ORG_ID=SITE_ORIGIN+'/#organization';
 const defaultImage=SPECIALTY_PHOTOS['spinal-care'].src;
-const org:JsonLd={'@context':context,'@type':'Organization','@id':ORG_ID,name:BRAND,url:SITE_ORIGIN+'/',areaServed:{'@type':'AdministrativeArea',name:'South Delhi, Delhi, India'}};
+const org:JsonLd={'@context':context,'@type':'Organization','@id':ORG_ID,name:BRAND,url:SITE_ORIGIN+'/',logo:SITE_ORIGIN+'/physiotherapy-at-home-logo.png',areaServed:{'@type':'AdministrativeArea',name:'South Delhi, Delhi, India'}};
 const website:JsonLd={'@context':context,'@type':'WebSite','@id':SITE_ID,name:BRAND,url:SITE_ORIGIN+'/',publisher:{'@id':ORG_ID}};
 const faq=(faqs:{question:string;answer:string}[]):JsonLd=>({'@context':context,'@type':'FAQPage',mainEntity:faqs.map(f=>({'@type':'Question',name:f.question,acceptedAnswer:{'@type':'Answer',text:f.answer}}))});
 const crumb=(items:[string,string][]):JsonLd=>({'@context':context,'@type':'BreadcrumbList',itemListElement:items.map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:SITE_ORIGIN+path}))});

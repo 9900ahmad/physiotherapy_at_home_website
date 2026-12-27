@@ -30,6 +30,7 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
   const [phone, setPhone] = useState('');
   const [locality, setLocality] = useState(SOUTH_DELHI_LOCALITIES[0].name);
   const [conditionTitle, setConditionTitle] = useState(initialTopic);
+  const selectedGuide = ALL_CONDITIONS.find(c => c.shortTitle === conditionTitle);
   const [slot, setSlot] = useState('Morning (8:00 AM – 11:30 AM)');
   const [notes, setNotes] = useState('');
   const [error, setError] = useState('');
@@ -118,6 +119,10 @@ export function BookVisitPage({ onNavigate, preselectedSlug }: BookVisitPageProp
           </h1>
           <p className="mt-3 max-w-2xl text-base text-[#4b6163]">
             Prepare a visit request for your preferred South Delhi timing window. This form saves details only on your device; it does not contact a coordinator or confirm an appointment.
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-[#4b6163]">
+            Review <SiteLink to="/conditions/" onNavigate={onNavigate} className="inline-condition-link">condition and recovery guides</SiteLink> or check <SiteLink to="/south-delhi-service-areas/" onNavigate={onNavigate} className="inline-condition-link">South Delhi service areas</SiteLink> before preparing details.
+            {selectedGuide && <> For your selected topic: <SiteLink to={selectedGuide.canonicalPath} onNavigate={onNavigate} className="inline-condition-link">{selectedGuide.shortTitle} patient guide</SiteLink>.</>}
           </p>
         </div>
       </section>

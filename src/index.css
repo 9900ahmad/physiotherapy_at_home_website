@@ -118,3 +118,19 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Brand motion stays subtle and does not shift layout. */
+.brand-logo {
+  transition: transform 220ms ease, filter 220ms ease;
+  transform-origin: center;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .brand-link:hover .brand-logo {
+    transform: translateY(-1px) scale(1.045);
+    filter: drop-shadow(0 3px 5px rgba(15, 107, 102, 0.19));
+  }
+}
+.brand-link:focus-visible { border-radius: 8px; }
+
+/* Sticky header is taller to allow the complete mark to remain legible. */
+html { scroll-padding-top: 104px; }

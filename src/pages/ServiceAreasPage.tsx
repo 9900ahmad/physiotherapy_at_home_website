@@ -1,3 +1,4 @@
+import { ConditionPathways } from '../components/ConditionPathways';
 import { AREA_FAQS } from '../data/patientGuides';
 import { FaqSection } from './ConditionDetailPage';
 import { ArrowRight, MapPin } from 'lucide-react';
@@ -65,6 +66,7 @@ export function ServiceAreasPage({ onNavigate }: ServiceAreasPageProps) {
           ))}
         </div>
 
+        <div className="mt-12"><ConditionPathways onNavigate={onNavigate} title="Choose the type of care you want to arrange"/></div>
         <div className="mt-12"><FaqSection faqs={AREA_FAQS}/></div>
         <div className="mt-12 flex flex-col items-start justify-between gap-5 rounded-lg border border-[#dde6e3] bg-white p-7 sm:flex-row sm:items-center">
           <div>
