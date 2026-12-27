@@ -1,0 +1,6 @@
+{
+  "name": "SouthDelhi Physio – Physiotherapy at Home Guides & Care",
+  "description": "Certified 1-on-1 physiotherapy at home across South Delhi. In-depth clinical guides covering spinal pain, sciatica, joint rehab, neurological recovery, sports injuries, post-operative care, and geriatric physiotherapy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
